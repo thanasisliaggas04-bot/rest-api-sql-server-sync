@@ -1,0 +1,13 @@
+test_exhausted_retry (test_sync.Tests.test_exhausted_retry) ... ok
+test_initial_incremental_and_noop (test_sync.Tests.test_initial_incremental_and_noop) ... ok
+test_invalid_page (test_sync.Tests.test_invalid_page) ... ok
+test_transient_retry (test_sync.Tests.test_transient_retry) ... ok
+test_write_failure_and_recovery (test_sync.Tests.test_write_failure_and_recovery) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 3.234s
+
+OK
+INITIAL {'checkpoint_before': 0, 'checkpoint_after': 10000, 'events': 10000, 'pages': 40, 'inserted': 10000, 'updated': 0, 'api_requests': 41, 'retries': 0}
+INCREMENTAL {'checkpoint_before': 10000, 'checkpoint_after': 10110, 'events': 110, 'pages': 1, 'inserted': 10, 'updated': 100, 'api_requests': 2, 'retries': 0}
+NO-OP {'checkpoint_before': 10110, 'checkpoint_after': 10110, 'events': 0, 'pages': 0, 'inserted': 0, 'updated': 0, 'api_requests': 1, 'retries': 0}
