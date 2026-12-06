@@ -1,0 +1,4 @@
+scenario,checkpoint_before,checkpoint_after,events,pages,inserted,updated,api_requests,retries
+initial,0,10000,10000,40,10000,0,41,0
+incremental,10000,10110,110,1,10,100,2,0
+no_changes,10110,10110,0,0,0,0,1,0
